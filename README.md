@@ -1,9 +1,9 @@
-# lg_toolkit
+# lg-toolkit
 
-`lg_toolkit` は、閉域自治体向け内部ツールで再利用するための**軽量テンプレート**と**小さな共通部品**を管理するリポジトリです。
+`lg-toolkit` は、閉域自治体向け内部ツールで再利用するための**軽量テンプレート**と**小さな共通部品**を管理するリポジトリです。
 
 - 個別ツール本体は管理しません
-- 開発方針・プロンプト管理用の [`lg_toolkit_guide`](https://github.com/YanTKYS/lg_toolkit_guide) とは分離します
+- 開発方針・プロンプト管理用の [`lg-toolkit-guide`](https://github.com/YanTKYS/lg-toolkit-guide) とは分離します
 - 最初から大規模フレームワーク化せず、最小構成から開始します
 
 主な変更は [変更履歴](CHANGELOG.md) を参照してください。
