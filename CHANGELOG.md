@@ -1,8 +1,12 @@
 # 変更履歴
 
-`lg_toolkit` のテンプレート、共通部品、サンプルと、その利用方法に関する主要な変更を新しい順に記録します。現行の使い方は [README.md](README.md) を参照してください。
+`lg-toolkit` のテンプレート、共通部品、サンプルと、その利用方法に関する主要な変更を新しい順に記録します。現行の使い方は [README.md](README.md) を参照してください。
 
 既存のタグ・GitHub Releasesに対応する版がない履歴は、`main` への取り込み日（日本時間）で記録します。今後も主要な変更を取り込む際に、利用者への影響と参照先をこの文書に追記します。
+
+## 2026-12-18
+
+- リポジトリ名を `lg_toolkit` から `lg-toolkit` に、関連リポジトリ名を `lg_toolkit_guide` から `lg-toolkit-guide` に変更しました。README・関連文書の現行の参照を新名称に更新しています。ライブラリ名（`lgtoolkit.js` など）、ディレクトリ構成、機能への変更はありません。以前の名称のURLは、GitHubのリダイレクトで引き続き開けます。 [Issue #7](https://github.com/YanTKYS/lg-toolkit/issues/7)
 
 ## 2026-11-27
 

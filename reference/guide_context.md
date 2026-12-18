@@ -1,9 +1,9 @@
 # guide_context
 
-このファイルは `lg_toolkit` 開発時に参照する方針の要点を保持するためのコンテキストです。
+このファイルは `lg-toolkit` 開発時に参照する方針の要点を保持するためのコンテキストです。
 
 > 正式なガイドは以下を参照:
-> https://yantkys.github.io/lg_toolkit_guide/
+> https://yantkys.github.io/lg-toolkit-guide/
 
 ## 要点（抜粋）
 
